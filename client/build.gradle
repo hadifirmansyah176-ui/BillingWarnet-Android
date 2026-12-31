@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.warnet.client'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.warnet.client'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '0.1'
+    }
+}

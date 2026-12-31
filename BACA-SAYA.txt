@@ -1,0 +1,12 @@
+BILLING WARNET - tahap 1
+
+1. Buka folder BillingWarnet di Android Studio, tunggu Gradle Sync selesai (perlu internet).
+2. Pilih modul "server" lalu Run ke HP operator.
+3. Pilih modul "client" lalu Run ke HP pelanggan.
+4. Sambungkan kedua HP ke WiFi yang sama.
+5. Di client, isi nama dan IP yang tampil di server.
+6. Di server, ketuk nama client, pilih "+ 1 menit (tes)".
+
+Batasan tahap 1:
+- Kunci layar memakai penyematan layar biasa: Android bisa minta persetujuan dan pelanggan masih bisa keluar.
+- Belum ada tarif, laporan, atau kata sandi. Siapa pun di WiFi yang sama bisa mengganggu koneksi.
